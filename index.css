@@ -1,0 +1,27 @@
+/* GLOBAL RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* PAGE SETTINGS */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f8f7f2;
+  font-family: Arial, sans-serif;
+}
+
+/* REACT ROOT */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
